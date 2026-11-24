@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 248" width="100%" role="img" aria-label="Silas Yang (Haoran Yang) Profile Banner">
+  <defs>
+    <pattern id="dotGridDarkEn" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.85" fill="#30363d" opacity="0.65" />
+    </pattern>
+    <clipPath id="cardClipDarkEn">
+      <rect x="8" y="8" width="824" height="232" rx="10" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClipDarkEn)">
+    <!-- Surface -->
+    <rect x="8" y="8" width="824" height="232" fill="#0d1117" />
+    <rect x="8" y="44" width="824" height="132" fill="url(#dotGridDarkEn)" />
+
+    <!-- Top Metadata Band & Bottom Spec Band -->
+    <rect x="8" y="8" width="824" height="36" fill="#161b22" />
+    <rect x="8" y="176" width="824" height="64" fill="#11161d" />
+
+    <!-- Restrained Steel-Slate Accent Edge -->
+    <rect x="8" y="8" width="4" height="232" fill="#587ea8" />
+
+    <!-- Structural Hairlines -->
+    <line x1="12" y1="44" x2="832" y2="44" stroke="#21262d" stroke-width="1" />
+    <line x1="12" y1="176" x2="832" y2="176" stroke="#21262d" stroke-width="1" />
+
+    <!-- Top Bar Metadata -->
+    <text x="36" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.8" fill="#8b949e">
+      SILAS YANG // PROFILE
+    </text>
+    <text x="804" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.2" fill="#8b949e">
+      UNNC · ENGINEERING GROUP · YEAR 1
+    </text>
+
+    <!-- Main Typography -->
+    <text x="36" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+      <tspan font-weight="600" font-size="31" letter-spacing="-0.4" fill="#f0f6fc">Silas Yang</tspan>
+      <tspan font-weight="400" font-size="17" dx="10" fill="#8b949e">(Haoran Yang)</tspan>
+    </text>
+
+    <text x="36" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" fill="#c9d1d9">
+      Engineering Group @ University of Nottingham Ningbo China
+    </text>
+
+    <text x="36" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#8b949e">
+      Focus: Systems &amp; CLI Tooling · AI Agent Security · Robotics &amp; ML
+    </text>
+
+    <!-- Right-side Precision Isometric Schematic -->
+    <g transform="translate(724, 110)">
+      <line x1="-58" y1="0" x2="-48" y2="0" stroke="#30363d" stroke-width="1" />
+      <line x1="48" y1="0" x2="58" y2="0" stroke="#30363d" stroke-width="1" />
+      <line x1="0" y1="-56" x2="0" y2="-49" stroke="#30363d" stroke-width="1" />
+      <line x1="0" y1="49" x2="0" y2="56" stroke="#30363d" stroke-width="1" />
+
+      <polygon points="0,-46 39.8,-23 39.8,23 0,46 -39.8,23 -39.8,-23" fill="none" stroke="#484f58" stroke-width="1.1" />
+      <line x1="0" y1="0" x2="39.8" y2="-23" stroke="#484f58" stroke-width="1" />
+      <line x1="0" y1="0" x2="-39.8" y2="-23" stroke="#484f58" stroke-width="1" />
+      <line x1="0" y1="0" x2="0" y2="46" stroke="#484f58" stroke-width="1" />
+
+      <polygon points="0,-24 20.8,-12 20.8,12 0,24 -20.8,12 -20.8,-12" fill="none" stroke="#30363d" stroke-width="1" stroke-dasharray="3 3" />
+
+      <circle cx="0" cy="-46" r="2.2" fill="#8b949e" />
+      <circle cx="39.8" cy="23" r="2.2" fill="#8b949e" />
+      <circle cx="-39.8" cy="23" r="2.2" fill="#8b949e" />
+      <circle cx="0" cy="0" r="3" fill="#587ea8" />
+    </g>
+
+    <!-- Bottom Spec Strip -->
+    <text x="36" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.4" fill="#8b949e">
+      LANGUAGES
+    </text>
+    <text x="36" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#e6edf3">
+      Rust · C++ · Python
+    </text>
+
+    <line x1="244" y1="188" x2="244" y2="228" stroke="#21262d" stroke-width="1" />
+
+    <text x="268" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.4" fill="#8b949e">
+      AI &amp; ROBOTICS
+    </text>
+    <text x="268" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#e6edf3">
+      PyTorch · ROS2
+    </text>
+
+    <line x1="454" y1="188" x2="454" y2="228" stroke="#21262d" stroke-width="1" />
+
+    <text x="478" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.4" fill="#8b949e">
+      SYSTEMS
+    </text>
+    <text x="478" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#e6edf3">
+      Ubuntu 24.04 · Windows 11 · Kali Linux
+    </text>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="8" y="8" width="824" height="232" rx="10" fill="none" stroke="#30363d" stroke-width="1" />
+</svg>
